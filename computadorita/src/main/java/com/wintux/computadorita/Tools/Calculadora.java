@@ -8,8 +8,8 @@ public class Calculadora {
 
     // Método principal: Convierte Infix a Postfix usando Shunting Yard
     public static String convertirApostfix(String infix) {
-        Queue<Character> colaResultado = new LinkedList<>(); // FIFO para el resultado
-        Stack<Character> pilaOperadores = new Stack<>();     // LIFO para operadores
+        Queue<Character> colaResultado = new LinkedList<>();
+        Stack<Character> pilaOperadores = new Stack<>();
 
         System.out.println("\n=== INICIANDO CONVERSIÓN ===");
 
@@ -73,7 +73,7 @@ public class Calculadora {
             cola.add(pila.pop());
         }
         if (!pila.isEmpty()) {
-            pila.pop(); // Descarta el '('
+            pila.pop();
         }
     }
 
