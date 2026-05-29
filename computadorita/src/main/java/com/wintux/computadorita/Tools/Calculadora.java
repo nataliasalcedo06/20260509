@@ -45,7 +45,7 @@ public class Calculadora {
             char c = postfix.charAt(i);
 
             if (Character.isDigit(c)) {
-                pilaNumeros.push((double) (c - '0')); // Convierte char a número
+                pilaNumeros.push((double) (c - '0'));
             } else if (esOperador(c)) {
                 ejecutarOperacion(c, pilaNumeros);
             }
